@@ -39,6 +39,7 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
 }
 
 body {
@@ -47,6 +48,7 @@ body {
   color: var(--text);
   line-height: 1.5;
   padding-bottom: 132px;
+  overflow-x: hidden;
 }
 
 a {
@@ -1049,13 +1051,26 @@ a {
 }
 
 @media (max-width: 520px) {
+  .header .container {
+    padding: 0 10px;
+  }
+
+  .header-inner {
+    height: 64px;
+    gap: 6px;
+  }
+
+  .brand {
+    gap: 6px;
+  }
+
   .brand-logo {
-    width: 40px;
-    height: 40px;
+    width: 34px;
+    height: 34px;
   }
 
   .brand-name {
-    font-size: 17px;
+    font-size: 16px;
   }
 
   .brand-sub {
@@ -1067,29 +1082,70 @@ a {
   }
 
   .icon-btn {
-    width: 34px;
-    height: 34px;
+    width: 30px;
+    height: 30px;
+  }
+
+  .icon-btn svg,
+  .account-btn svg,
+  .cart-btn svg {
+    width: 15px;
+    height: 15px;
+  }
+
+  .mini-badge {
+    min-width: 15px;
+    height: 15px;
+    line-height: 15px;
+    font-size: 9.5px;
+    top: -1px;
+    right: -1px;
   }
 
   .cart-btn {
-    margin-left: 3px;
-    padding: 7px 9px;
+    margin-left: 2px;
+    padding: 6px 8px;
     gap: 4px;
+  }
+
+  .cart-badge {
+    min-width: 18px;
+    height: 18px;
+    font-size: 11px;
+    padding: 0 5px;
   }
 
   .account-btn {
     position: relative;
-    margin-left: 3px;
-    width: 34px;
-    height: 34px;
+    margin-left: 2px;
+    width: 30px;
+    height: 30px;
     padding: 0;
   }
 
   .account-btn .account-online-dot {
     position: absolute;
-    top: 2px;
-    right: 2px;
+    top: 1px;
+    right: 1px;
     box-shadow: 0 0 0 2px var(--navy);
+  }
+
+  .promo-strip {
+    font-size: 11px;
+    padding: 5px 10px;
+    line-height: 1.35;
+  }
+
+  .account-body {
+    padding: 18px 16px 24px;
+  }
+}
+
+@media (max-width: 767px) {
+  input:not([type="range"]):not([type="checkbox"]):not([type="radio"]),
+  select,
+  textarea {
+    font-size: 16px !important;
   }
 }
 
@@ -1814,6 +1870,7 @@ a {
 .product-info {
   padding: 12px 14px;
   flex: 1;
+  min-width: 0;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -1849,6 +1906,7 @@ a {
 
 .product-footer {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 6px;
@@ -3672,7 +3730,7 @@ a {
 }
 
 .privacy-banner.lift-above-cart {
-  bottom: 124px;
+  bottom: 132px;
 }
 
 .privacy-banner strong {
@@ -3916,6 +3974,46 @@ a {
 
   .chat-widget {
     bottom: 136px;
+  }
+}
+
+/* Final Mobile Overrides (placed at end so they always win in cascade) */
+@media (max-width: 520px) {
+  .chat-widget {
+    bottom: 66px;
+    max-height: 70vh;
+  }
+
+  .product-footer {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+  }
+
+  .card-actions {
+    display: flex;
+    gap: 6px;
+    width: 100%;
+  }
+
+  .opt-btn,
+  .add-btn {
+    flex: 1;
+    white-space: nowrap;
+    text-align: center;
+    padding: 6px 8px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 420px) {
+  .product-img {
+    width: 104px;
+    min-width: 104px;
+  }
+
+  .product-info {
+    padding: 10px 11px;
   }
 }
 
