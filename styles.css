@@ -1041,6 +1041,19 @@ a {
   border-radius: 999px;
 }
 
+.profile-quick-links {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.profile-quick-links .btn {
+  border-radius: 10px;
+  padding: 9px 10px;
+  font-size: 12.5px;
+}
+
 .profile-actions-row {
   display: flex;
   justify-content: space-between;
@@ -3993,13 +4006,75 @@ a {
 
 /* Final Mobile Overrides (placed at end so they always win in cascade) */
 @media (max-width: 520px) {
-  .reviews-section {
-    padding: 16px 14px;
+  /* 1. Header điện thoại gọn thoáng: chỉ giữ 4 nút chính (Tìm kiếm, Đơn hàng, Giỏ hàng, Tài khoản) */
+  #openPointsBtn,
+  #openFavBtn {
+    display: none !important;
+  }
+
+  .header-actions {
+    gap: 6px;
+  }
+
+  .icon-btn,
+  .account-btn {
+    width: 34px;
+    height: 34px;
+  }
+
+  .cart-btn {
+    padding: 7px 10px;
+  }
+
+  /* 2. Thanh khuyến mãi trên cùng gọn 1 dòng thanh mảnh */
+  .promo-strip {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    padding: 6px 12px;
+    font-size: 11.5px;
+  }
+
+  /* 3. Ẩn nút mũi tên lên đầu trang trên Mobile & thu gọn nút Trợ lý thành hình tròn 44px */
+  .back-to-top {
+    display: none !important;
+  }
+
+  .chat-launcher {
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    justify-content: center;
+    gap: 0;
+  }
+
+  .chat-launcher .chat-online-dot {
+    position: absolute;
+    top: 2px;
+    right: 2px;
+    box-shadow: 0 0 0 2px var(--navy);
   }
 
   .chat-widget {
     bottom: 66px;
     max-height: 70vh;
+  }
+
+  /* 4. Thẻ món & khối đánh giá thoáng, sạch chữ */
+  .reviews-section {
+    padding: 16px 14px;
+  }
+
+  .product-desc {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    margin-bottom: 8px;
+  }
+
+  .aud-badges {
+    margin-bottom: 5px;
   }
 
   .product-footer {

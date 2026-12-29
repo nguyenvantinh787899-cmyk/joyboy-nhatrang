@@ -981,7 +981,12 @@ function injectSharedModals() {
             </div>
           </div>
 
-          <form id="profileUpdateForm" class="checkout-form auth-form" style="margin-top:18px;">
+          <div class="profile-quick-links">
+            <button type="button" class="btn btn-outline btn-sm" id="profileOpenPointsBtn"><i data-lucide="coins" class="icon-sm"></i> Đổi điểm JoyPoints</button>
+            <button type="button" class="btn btn-outline btn-sm" id="profileOpenFavBtn"><i data-lucide="heart" class="icon-sm"></i> Món yêu thích (<span id="profFavCount">0</span>)</button>
+          </div>
+
+          <form id="profileUpdateForm" class="checkout-form auth-form" style="margin-top:16px;">
             <div class="form-group">
               <label for="profName">Họ và tên</label>
               <input type="text" id="profName" required />
@@ -2005,6 +2010,8 @@ window.openAccountModal = function (defaultTab = "login") {
     const tier = joyPoints >= 80 ? "Hạng Vàng" : joyPoints >= 30 ? "Hạng Bạc" : "Thành viên Mới";
     document.getElementById("profileTierText").textContent = tier;
     document.getElementById("profilePtsText").textContent = `${joyPoints} điểm JoyPoints`;
+    const pfc = document.getElementById("profFavCount");
+    if (pfc) pfc.textContent = favorites.length;
     document.getElementById("profName").value = currentUser.name;
     document.getElementById("profAddress").value = currentUser.address || "";
   } else {
@@ -2385,6 +2392,14 @@ function bindSharedEvents() {
 
   // Account Modal Events (Login / Register / Profile)
   document.getElementById("openAccountBtn")?.addEventListener("click", () => openAccountModal("login"));
+  document.getElementById("profileOpenPointsBtn")?.addEventListener("click", () => {
+    closeModalById("accountModal");
+    openPointsModal();
+  });
+  document.getElementById("profileOpenFavBtn")?.addEventListener("click", () => {
+    closeModalById("accountModal");
+    openFavoritesModal();
+  });
   document.querySelectorAll(".auth-tab").forEach((tab) => {
     tab.addEventListener("click", () => {
       const target = tab.dataset.authTab;
