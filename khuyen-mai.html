@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khuyến mãi & Combo - JoyBoy Nha Trang</title>
+  <meta name="description" content="Săn mã giảm giá JOYBOY15, COMBO20K, FREESHIP và Flash Sale khung giờ vàng tại JoyBoy Nha Trang." />
+  <meta property="og:title" content="Ưu đãi & Combo tiết kiệm – JoyBoy Nha Trang" />
+  <meta property="og:image" content="logo-joyboy.jpg" />
+  <link rel="icon" type="image/jpeg" href="logo-joyboy.jpg" />
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#1C1917" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body data-page="promo">
+  <div class="promo-strip">
+    Ưu đãi hôm nay: Nhập mã <strong>JOYBOY15</strong> giảm 15% • <strong>COMBO20K</strong> giảm 20.000đ đơn từ 120K • <strong>FREESHIP</strong> miễn phí ship (Tự động Freeship đơn từ 150K)
+  </div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="logo-joyboy.jpg" alt="Logo JoyBoy Nha Trang" class="brand-logo" />
+        <div>
+          <div class="brand-name">JoyBoy</div>
+          <div class="brand-sub">Food Delivery • Nha Trang</div>
+        </div>
+      </a>
+
+      <button class="store-pill" id="openStoreBtn">
+        <span class="store-dot"></span>
+        <span id="headerStoreText">CS1: 02 Nguyễn Đình Chiểu, Vĩnh Thọ</span>
+        <i data-lucide="chevron-down" class="icon-sm"></i>
+      </button>
+
+      <nav class="nav-links">
+        <a href="index.html">Trang chủ</a>
+        <a href="thuc-don.html">Thực đơn</a>
+        <a href="khuyen-mai.html" class="active">Khuyến mãi</a>
+        <a href="dat-tiec.html">Đặt tiệc</a>
+        <a href="cua-hang.html">Cửa hàng</a>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-dropdown-btn">Khám phá <i data-lucide="chevron-down" class="icon-sm"></i></button>
+          <div class="nav-dropdown-menu">
+            <a href="ve-chung-toi.html"><i data-lucide="award" class="icon-sm"></i> Về JoyBoy & VSATTP</a>
+            <a href="tin-tuc.html"><i data-lucide="newspaper" class="icon-sm"></i> Tin tức & Sự kiện</a>
+            <a href="huong-dan-thanh-toan.html"><i data-lucide="qr-code" class="icon-sm"></i> Hướng dẫn QR & FAQ</a>
+            <a href="chinh-sach-bao-mat.html"><i data-lucide="shield-check" class="icon-sm"></i> Chính sách bảo mật</a>
+          </div>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="openSearchBtn" title="Tìm kiếm món (Ctrl+K)" aria-label="Tìm kiếm"><i data-lucide="search"></i></button>
+        <button class="icon-btn" id="openPointsBtn" title="Điểm thưởng JoyPoints" aria-label="Điểm thưởng"><i data-lucide="coins"></i> <span class="mini-badge" id="pointsBadge">0</span></button>
+        <button class="icon-btn" id="openFavBtn" aria-label="Món yêu thích"><i data-lucide="heart"></i> <span class="mini-badge" id="favBadge">0</span></button>
+        <button class="icon-btn" id="openOrdersBtn" aria-label="Đơn hàng"><i data-lucide="receipt-text"></i> <span class="mini-badge" id="ordersBadge">0</span></button>
+        <button class="cart-btn" id="openCartBtn" aria-label="Mở giỏ hàng">
+          <i data-lucide="shopping-bag"></i> <span class="cart-btn-text">Giỏ hàng</span>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+        <button class="account-btn" id="openAccountBtn" title="Đăng nhập / Đăng ký thành viên JoyBoy" aria-label="Tài khoản">
+          <i data-lucide="user"></i> <span class="account-btn-text">Đăng nhập</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-store-bar">
+    <button class="mobile-store-btn" id="mobileStoreBtn">
+      <span class="inline-icon-text"><i data-lucide="map-pin" class="icon-sm"></i> Giao từ: <strong id="mobileStoreText">CS1: Vĩnh Thọ (ĐH Nha Trang)</strong></span>
+      <span class="change-link">Đổi</span>
+    </button>
+  </div>
+
+  <section class="page-banner">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Trang chủ</a> / Khuyến mãi & Combo</div>
+      <h1>Săn ưu đãi & Combo tiết kiệm JoyBoy</h1>
+      <p>Tổng hợp mã giảm giá độc quyền cho khách hàng TP. Nha Trang, Flash Sale giờ vàng và các gói Combo ăn no giá sinh viên.</p>
+    </div>
+  </section>
+
+  <main class="container main-section">
+    <div class="section-head">
+      <div>
+        <h2>Kho mã giảm giá áp dụng ngay</h2>
+        <p>Bấm "Dùng ngay" để hệ thống tự động trừ tiền trong giỏ hàng</p>
+      </div>
+    </div>
+    <div class="voucher-grid" id="voucherWalletGrid"></div>
+
+    <section class="flash-section" style="margin-top:34px;">
+      <div class="flash-header">
+        <div class="flash-title-wrap">
+          <h2 class="inline-icon-text"><i data-lucide="zap"></i> FLASH SALE HÔM NAY</h2>
+          <div class="flash-countdown">
+            Kết thúc sau: <span id="fsHours">01</span>:<span id="fsMins">45</span>:<span id="fsSecs">00</span>
+          </div>
+        </div>
+        <span class="flash-sub">Áp dụng cho cả thanh toán VietQR & COD</span>
+      </div>
+      <div class="flash-grid" id="flashSaleGrid"></div>
+    </section>
+
+    <section style="margin-top:36px;">
+      <div class="section-head">
+        <div>
+          <h2>Gói Combo tiết kiệm đến 25%</h2>
+          <p>Phù hợp cho bữa trưa sinh viên, nhóm bạn học hoặc gia đình</p>
+        </div>
+        <a href="thuc-don.html" class="btn btn-outline btn-sm">Xem thêm món lẻ <i data-lucide="arrow-right" class="icon-sm"></i></a>
+      </div>
+      <div class="product-grid" id="promoComboGrid"></div>
+    </section>
+
+    <section style="margin-top:36px;">
+      <div class="section-head">
+        <div>
+          <h2>Lịch ưu đãi hàng tuần tại JoyBoy Nha Trang</h2>
+          <p>Mỗi ngày một chương trình khuyến mãi riêng cho khu vực nội thành</p>
+        </div>
+      </div>
+      <div class="deals-grid">
+        <div class="deal-day-card">
+          <span class="badge-local-soft">Thứ 2 – Thứ 4</span>
+          <h3>Ngày hội Sinh viên ĐH Nha Trang</h3>
+          <p>Nhập mã <strong>NTUSV</strong> giảm ngay 15% toàn bộ thực đơn, giao miễn phí khu vực KTX và P. Vĩnh Thọ cho đơn từ 100K.</p>
+          <button type="button" class="btn btn-outline btn-sm" style="margin-top:10px;" onclick="applyVoucherCode('NTUSV', true)">Dùng mã NTUSV ngay</button>
+        </div>
+        <div class="deal-day-card">
+          <span class="badge-local-soft">Thứ 5 – Thứ 6</span>
+          <h3>Ngày Thanh Toán Không Tiền Mặt</h3>
+          <p>Quét mã <strong>VietQR</strong> thành công trên điện thoại được tặng thêm 1 ly Trà Chanh Dây mát lạnh cho đơn từ 150K.</p>
+        </div>
+        <div class="deal-day-card">
+          <span class="badge-local-soft">Thứ 7 – Chủ Nhật</span>
+          <h3>Tiệc Cuối Tuần Cả Nhà Vui</h3>
+          <p>Nhập mã <strong>COMBO20K</strong> giảm ngay 20.000đ khi đặt Pizza Hải Sản Nha Trang kèm Combo Nhóm 2 người.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <div class="footer-brand">
+          <img src="logo-joyboy.jpg" alt="Logo JoyBoy" class="footer-logo" />
+          <div>
+            <h3>JoyBoy Nha Trang</h3>
+            <p class="footer-slogan">Giòn nóng niềm vui – Giao nhanh tận cửa</p>
+          </div>
+        </div>
+        <p class="inline-icon-text"><i data-lucide="user" class="icon-sm"></i> Chủ cửa hàng: <strong>Nguyễn Văn Tĩnh</strong></p>
+        <p class="inline-icon-text"><i data-lucide="map-pin" class="icon-sm"></i> Số 02 Nguyễn Đình Chiểu, P. Vĩnh Thọ, TP. Nha Trang, Khánh Hòa</p>
+        <p class="inline-icon-text"><i data-lucide="phone" class="icon-sm"></i> Hotline đặt món: <a href="tel:0905123456"><strong>0905 123 456</strong></a></p>
+      </div>
+      <div>
+        <h4>Điều hướng nhanh</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Trang chủ</a></li>
+          <li><a href="thuc-don.html">Thực đơn đầy đủ (40 món)</a></li>
+          <li><a href="khuyen-mai.html">Khuyến mãi & Combo</a></li>
+          <li><a href="dat-tiec.html">Đặt tiệc Sinh nhật & Lớp học</a></li>
+          <li><a href="cua-hang.html">Cửa hàng & Liên hệ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Khám phá & Bảo mật</h4>
+        <ul class="footer-links">
+          <li><a href="ve-chung-toi.html">Về JoyBoy & Quy trình VSATTP</a></li>
+          <li><a href="tin-tuc.html">Tin tức & Ưu đãi sự kiện</a></li>
+          <li><a href="huong-dan-thanh-toan.html">Hướng dẫn đặt hàng & FAQ</a></li>
+          <li><a href="chinh-sach-bao-mat.html">Chính sách bảo mật thông tin</a></li>
+          <li><a href="#" id="footerOrdersLink">Tra cứu đơn hàng đã đặt</a></li>
+        </ul>
+        <div class="trust-badges">
+          <span class="trust-pill inline-icon-text"><i data-lucide="lock" class="icon-sm"></i> HTTPS / SSL</span>
+          <span class="trust-pill inline-icon-text"><i data-lucide="shield-check" class="icon-sm"></i> Nghị định 13/2023</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 JoyBoy Nha Trang – Trang Khuyến mãi & Combo.</div>
+  </footer>
+
+  <div class="mobile-cart-bar hidden" id="mobileCartBar">
+    <div class="mobile-cart-info">
+      <strong id="mobileCartQty">0 món</strong>
+      <span id="mobileCartTotal">0đ</span>
+    </div>
+    <button class="btn btn-primary btn-sm" id="mobileCheckoutBtn">Đặt hàng & Quét QR <i data-lucide="arrow-right" class="icon-sm"></i></button>
+  </div>
+
+  <nav class="mobile-bottom-nav" aria-label="Điều hướng di động">
+    <a href="index.html" class="mb-nav-item"><i data-lucide="home"></i><small>Trang chủ</small></a>
+    <a href="thuc-don.html" class="mb-nav-item"><i data-lucide="utensils"></i><small>Thực đơn</small></a>
+    <a href="khuyen-mai.html" class="mb-nav-item active"><i data-lucide="ticket"></i><small>Ưu đãi</small></a>
+    <a href="cua-hang.html" class="mb-nav-item"><i data-lucide="map-pin"></i><small>Cửa hàng</small></a>
+    <a href="chinh-sach-bao-mat.html" class="mb-nav-item"><i data-lucide="shield-check"></i><small>Bảo mật</small></a>
+  </nav>
+
+  <div id="sharedModalsRoot"></div>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hướng dẫn đặt hàng, Thanh toán VietQR & FAQ - JoyBoy Nha Trang</title>
+  <meta name="description" content="Hướng dẫn 4 bước đặt đồ ăn nhanh và quét mã VietQR trên điện thoại, chính sách giao hàng nóng 20 phút và câu hỏi thường gặp tại JoyBoy Nha Trang." />
+  <meta property="og:title" content="Hướng dẫn đặt hàng & Thanh toán VietQR – JoyBoy Nha Trang" />
+  <meta property="og:image" content="logo-joyboy.jpg" />
+  <link rel="icon" type="image/jpeg" href="logo-joyboy.jpg" />
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#1C1917" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body data-page="guide">
+  <div class="promo-strip">
+    Hướng dẫn đặt món nhanh & Thanh toán VietQR an toàn trên Mobile tại TP. Nha Trang
+  </div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="logo-joyboy.jpg" alt="Logo JoyBoy Nha Trang" class="brand-logo" />
+        <div>
+          <div class="brand-name">JoyBoy</div>
+          <div class="brand-sub">Food Delivery • Nha Trang</div>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="index.html">Trang chủ</a>
+        <a href="thuc-don.html">Thực đơn</a>
+        <a href="khuyen-mai.html">Khuyến mãi</a>
+        <a href="dat-tiec.html">Đặt tiệc</a>
+        <a href="cua-hang.html">Cửa hàng</a>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-dropdown-btn active">Khám phá <i data-lucide="chevron-down" class="icon-sm"></i></button>
+          <div class="nav-dropdown-menu">
+            <a href="ve-chung-toi.html"><i data-lucide="award" class="icon-sm"></i> Về JoyBoy & VSATTP</a>
+            <a href="tin-tuc.html"><i data-lucide="newspaper" class="icon-sm"></i> Tin tức & Sự kiện</a>
+            <a href="huong-dan-thanh-toan.html" class="active"><i data-lucide="qr-code" class="icon-sm"></i> Hướng dẫn QR & FAQ</a>
+            <a href="chinh-sach-bao-mat.html"><i data-lucide="shield-check" class="icon-sm"></i> Chính sách bảo mật</a>
+          </div>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="openSearchBtn" title="Tìm kiếm món (Ctrl+K)" aria-label="Tìm kiếm"><i data-lucide="search"></i></button>
+        <button class="icon-btn" id="openPointsBtn" title="Điểm thưởng JoyPoints" aria-label="Điểm thưởng"><i data-lucide="coins"></i> <span class="mini-badge" id="pointsBadge">0</span></button>
+        <button class="icon-btn" id="openFavBtn" aria-label="Món yêu thích"><i data-lucide="heart"></i> <span class="mini-badge" id="favBadge">0</span></button>
+        <button class="icon-btn" id="openOrdersBtn" aria-label="Đơn hàng"><i data-lucide="receipt-text"></i> <span class="mini-badge" id="ordersBadge">0</span></button>
+        <button class="cart-btn" id="openCartBtn" aria-label="Mở giỏ hàng">
+          <i data-lucide="shopping-bag"></i> <span class="cart-btn-text">Giỏ hàng</span>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+        <button class="account-btn" id="openAccountBtn" title="Đăng nhập / Đăng ký thành viên JoyBoy" aria-label="Tài khoản">
+          <i data-lucide="user"></i> <span class="account-btn-text">Đăng nhập</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Trang chủ</a> / Hướng dẫn & Câu hỏi thường gặp</div>
+      <h1>Hướng dẫn đặt món, Thanh toán VietQR & FAQ</h1>
+      <p>Quy trình 4 bước quét mã QR động trên điện thoại, cam kết giao đồ ăn nóng giòn và giải đáp nhanh mọi thắc mắc của khách hàng.</p>
+    </div>
+  </section>
+
+  <main class="container main-section">
+    <!-- 4-Step VietQR Guide -->
+    <section class="guide-section">
+      <div class="section-head">
+        <div>
+          <h2>Quy trình 4 bước đặt món & thanh toán VietQR trên Mobile</h2>
+          <p>Đăng nhập 1 chạm, quét mã QR tự động điền số tiền, không cần nhập số thẻ ngân hàng</p>
+        </div>
+      </div>
+
+      <div class="guide-steps-grid">
+        <div class="guide-step-card">
+          <span class="step-num">Bước 1</span>
+          <h3>Chọn món & Tùy chỉnh</h3>
+          <p>Chọn món từ 40 món thực đơn, lọc nhanh theo nhóm Trẻ em, Người lớn, Healthy và tùy chỉnh Size/Topping theo sở thích.</p>
+        </div>
+        <div class="guide-step-card">
+          <span class="step-num">Bước 2</span>
+          <h3>Nhập địa chỉ & Áp mã</h3>
+          <p>Mở Giỏ hàng, áp dụng mã giảm giá (JOYBOY15, COMBO20K, FREESHIP), điền Tên, SĐT, địa chỉ giao hàng và chọn <strong>VietQR</strong>.</p>
+        </div>
+        <div class="guide-step-card">
+          <span class="step-num">Bước 3</span>
+          <h3>Lưu ảnh & Quét mã QR</h3>
+          <p>Bấm <strong>Lưu ảnh mã QR</strong> về điện thoại, mở app Ngân hàng / MoMo / VNPAY chọn "Quét từ thư viện ảnh" — số tiền & mã đơn sẽ tự điền.</p>
+        </div>
+        <div class="guide-step-card">
+          <span class="step-num">Bước 4</span>
+          <h3>Đối soát & Nhận món nóng</h3>
+          <p>Bấm <strong>Tôi đã chuyển khoản thành công</strong> để hệ thống đối soát mã giao dịch và theo dõi 4 bước bếp làm món – tài xế giao tận cửa.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Local Delivery & Hot-Food Guarantee -->
+    <section class="policy-card" style="margin-top:32px;">
+      <span class="badge-local-soft">Chính sách giao hàng & Đổi trả minh bạch</span>
+      <h2 style="font-size:20px;margin-bottom:10px;">Cam kết giao hàng Local tại TP. Nha Trang</h2>
+      <ul style="padding-left:20px;font-size:14px;display:flex;flex-direction:column;gap:8px;">
+        <li><strong>Thời gian giao tiêu chuẩn:</strong> 15–20 phút (P. Vĩnh Thọ, Vĩnh Hải, Lộc Thọ) và 25–30 phút (P. Phước Long, Vĩnh Nguyên). Vào khung giờ cao điểm (11:30–13:00, 18:00–20:00) có thể cộng thêm 5–10 phút.</li>
+        <li><strong>Miễn phí giao hàng (Freeship):</strong> Tự động áp dụng cho mọi đơn hàng từ <strong>150.000đ</strong> trở lên hoặc khi dùng mã <strong>FREESHIP</strong>.</li>
+        <li><strong>Cam kết đổi món / hoàn tiền 100%:</strong> Nếu món giao bị sai, thiếu món, đồ ăn bị nguội hoặc bao bì hư hỏng do vận chuyển, khách hàng chỉ cần gọi Hotline <strong>0905 123 456</strong> trong vòng 30 phút để JoyBoy giao bù miễn phí hoặc hoàn tiền qua tài khoản ngân hàng trong 2 giờ.</li>
+      </ul>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section style="margin-top:34px;">
+      <div class="section-head">
+        <div>
+          <h2>Câu hỏi thường gặp (FAQ)</h2>
+          <p>Bấm vào từng câu hỏi để xem giải đáp chi tiết</p>
+        </div>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>1. Tôi đang dùng điện thoại thì làm sao tự quét mã QR trên chính màn hình đó?</summary>
+          <p>Rất đơn giản: Tại khung mã VietQR, bạn bấm nút <strong>Lưu ảnh mã QR về điện thoại</strong>. Sau đó mở ứng dụng Ngân hàng (VietinBank iPay, Vietcombank, MB Bank, BIDV, Techcombank...) hoặc ví MoMo/VNPAY, vào mục Quét QR và chọn <strong>Tải ảnh từ thư viện</strong>. App sẽ tự động điền đúng số tiền và mã đơn hàng của bạn.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>2. Nếu tôi chuyển khoản nhưng quên ghi đúng Nội dung chuyển khoản (#JB...) thì sao?</summary>
+          <p>Bạn hoàn toàn yên tâm. Hãy chụp màn hình biên lai chuyển khoản thành công và gọi ngay Hotline <strong>0905 123 456</strong> (hoặc gửi tin nhắn tại trang <a href="cua-hang.html" style="color:var(--brand);text-decoration:underline;font-weight:600;">Cửa hàng & Liên hệ</a>). Nhân viên sẽ đối soát thủ công theo số điện thoại và xác nhận đơn trong vòng 3 phút.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>3. Tôi có cần đăng ký tài khoản mới đặt được đồ ăn trên JoyBoy không?</summary>
+          <p>Có! Bạn chỉ mất 10 giây để <strong>Đăng ký / Đăng nhập tài khoản JoyBoy</strong> (nút <em>Đăng nhập</em> góc trên bên phải) để đặt món, lưu sổ địa chỉ, theo dõi đơn hàng riêng tư và nhận ngay <strong>+20 điểm JoyPoints</strong> chào mừng. Bạn có thể tự xóa tài khoản bất cứ lúc nào theo Nghị định 13/2023/NĐ-CP.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>4. Thanh toán qua mã QR trên website có bị lưu thông tin thẻ hay tài khoản ngân hàng không?</summary>
+          <p>Tuyệt đối không. Mã VietQR chỉ cung cấp thông tin nhận tiền của JoyBoy. Toàn bộ thao tác xác thực mật khẩu, FaceID hay mã OTP đều diễn ra hoàn toàn trên ứng dụng ngân hàng của bạn. Bạn có thể xem chi tiết tại <a href="chinh-sach-bao-mat.html" style="color:var(--brand);text-decoration:underline;font-weight:600;">Chính sách bảo mật thông tin</a>.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>5. Tôi muốn đặt trước đồ ăn cho giờ nghỉ trưa (11:30 hoặc 12:15) có được không?</summary>
+          <p>Được! Trong Giỏ hàng, tại mục <strong>Thời gian giao hàng</strong>, bạn chỉ cần chọn khung giờ hẹn giao trước (11:30, 12:15, 18:30 hoặc 20:00). Bếp JoyBoy sẽ bắt đầu chế biến trước giờ hẹn 20 phút để giao đến tay bạn đúng lúc còn nóng giòn.</p>
+        </details>
+      </div>
+    </section>
+
+    <div class="section-more-wrap">
+      <a href="thuc-don.html" class="btn btn-primary btn-lg">Quay lại Thực đơn 40 món <i data-lucide="arrow-right"></i></a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <div class="footer-brand">
+          <img src="logo-joyboy.jpg" alt="Logo JoyBoy" class="footer-logo" />
+          <div>
+            <h3>JoyBoy Nha Trang</h3>
+            <p class="footer-slogan">Giòn nóng niềm vui – Giao nhanh tận cửa</p>
+          </div>
+        </div>
+        <p class="inline-icon-text"><i data-lucide="user" class="icon-sm"></i> Chủ cửa hàng: <strong>Nguyễn Văn Tĩnh</strong></p>
+        <p class="inline-icon-text"><i data-lucide="map-pin" class="icon-sm"></i> Số 02 Nguyễn Đình Chiểu, P. Vĩnh Thọ, TP. Nha Trang, Khánh Hòa</p>
+        <p class="inline-icon-text"><i data-lucide="phone" class="icon-sm"></i> Hotline đặt món: <a href="tel:0905123456"><strong>0905 123 456</strong></a></p>
+      </div>
+      <div>
+        <h4>Điều hướng nhanh</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Trang chủ</a></li>
+          <li><a href="thuc-don.html">Thực đơn đầy đủ (40 món)</a></li>
+          <li><a href="khuyen-mai.html">Khuyến mãi & Combo</a></li>
+          <li><a href="dat-tiec.html">Đặt tiệc Sinh nhật & Lớp học</a></li>
+          <li><a href="cua-hang.html">Cửa hàng & Liên hệ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Khám phá & Bảo mật</h4>
+        <ul class="footer-links">
+          <li><a href="ve-chung-toi.html">Về JoyBoy & Quy trình VSATTP</a></li>
+          <li><a href="tin-tuc.html">Tin tức & Ưu đãi sự kiện</a></li>
+          <li><a href="huong-dan-thanh-toan.html">Hướng dẫn đặt hàng & FAQ</a></li>
+          <li><a href="chinh-sach-bao-mat.html">Chính sách bảo mật thông tin</a></li>
+          <li><a href="#" id="footerOrdersLink">Tra cứu đơn hàng đã đặt</a></li>
+        </ul>
+        <div class="trust-badges">
+          <span class="trust-pill inline-icon-text"><i data-lucide="lock" class="icon-sm"></i> HTTPS / SSL</span>
+          <span class="trust-pill inline-icon-text"><i data-lucide="shield-check" class="icon-sm"></i> Nghị định 13/2023</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 JoyBoy Nha Trang – Hướng dẫn đặt hàng & Thanh toán VietQR.</div>
+  </footer>
+
+  <div class="mobile-cart-bar hidden" id="mobileCartBar">
+    <div class="mobile-cart-info">
+      <strong id="mobileCartQty">0 món</strong>
+      <span id="mobileCartTotal">0đ</span>
+    </div>
+    <button class="btn btn-primary btn-sm" id="mobileCheckoutBtn">Đặt hàng & Quét QR <i data-lucide="arrow-right" class="icon-sm"></i></button>
+  </div>
+
+  <nav class="mobile-bottom-nav" aria-label="Điều hướng di động">
+    <a href="index.html" class="mb-nav-item"><i data-lucide="home"></i><small>Trang chủ</small></a>
+    <a href="thuc-don.html" class="mb-nav-item"><i data-lucide="utensils"></i><small>Thực đơn</small></a>
+    <a href="khuyen-mai.html" class="mb-nav-item"><i data-lucide="ticket"></i><small>Ưu đãi</small></a>
+    <a href="cua-hang.html" class="mb-nav-item"><i data-lucide="map-pin"></i><small>Cửa hàng</small></a>
+    <a href="chinh-sach-bao-mat.html" class="mb-nav-item"><i data-lucide="shield-check"></i><small>Bảo mật</small></a>
+  </nav>
+
+  <div id="sharedModalsRoot"></div>
+  <script src="app.js"></script>
+</body>
+</html>
