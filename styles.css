@@ -4077,6 +4077,34 @@ a {
   }
 
   /* 4. Thẻ món & khối đánh giá thoáng, sạch chữ */
+  .page-banner h1 {
+    font-size: 21px;
+    line-height: 1.28;
+  }
+
+  .policy-toc {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+
+  .policy-toc strong {
+    grid-column: 1 / -1;
+    font-size: 13px;
+    margin-bottom: 2px;
+  }
+
+  .policy-toc a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 7px 8px;
+    border-radius: 10px;
+    font-size: 12px;
+    line-height: 1.25;
+  }
+
   .reviews-section {
     padding: 16px 14px;
   }
