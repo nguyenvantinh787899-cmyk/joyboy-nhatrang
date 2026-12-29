@@ -2020,6 +2020,10 @@ a {
   gap: 24px;
 }
 
+.reviews-layout > * {
+  min-width: 0;
+}
+
 .rating-big {
   display: flex;
   align-items: center;
@@ -3977,8 +3981,22 @@ a {
   }
 }
 
+.footer-brand-col p.inline-icon-text {
+  display: block;
+  line-height: 1.55;
+}
+
+.footer-brand-col p.inline-icon-text svg {
+  margin-right: 6px;
+  vertical-align: -2px;
+}
+
 /* Final Mobile Overrides (placed at end so they always win in cascade) */
 @media (max-width: 520px) {
+  .reviews-section {
+    padding: 16px 14px;
+  }
+
   .chat-widget {
     bottom: 66px;
     max-height: 70vh;
