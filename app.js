@@ -2771,10 +2771,6 @@ function bindSharedEvents() {
     const rememberChecked = document.getElementById("rememberInfoCheck").checked;
     const phoneError = document.getElementById("phoneError");
 
-    if (!name || !address) {
-      showAuthMsg("Vui lòng nhập đầy đủ họ tên và địa chỉ giao hàng mặc định.");
-      return;
-    }
     if (!/^(0[35789])[0-9]{8}$/.test(rawPhone)) {
       phoneError.classList.remove("hidden");
       document.getElementById("customerPhone").focus();
@@ -3011,10 +3007,6 @@ function bindPageSpecificFeatures() {
     const name = document.getElementById("ctName").value.trim();
     const rawPhone = document.getElementById("ctPhone").value.replace(/\s+/g, "");
     const fb = document.getElementById("ctFeedback");
-    if (!name || !address) {
-      showAuthMsg("Vui lòng nhập đầy đủ họ tên và địa chỉ giao hàng mặc định.");
-      return;
-    }
     if (!/^(0[35789])[0-9]{8}$/.test(rawPhone)) {
       fb.style.background = "#fee2e2";
       fb.style.color = "#b91c1c";
@@ -3061,10 +3053,6 @@ function bindPageSpecificFeatures() {
     const rawPhone = document.getElementById("dsarPhone").value.replace(/\s+/g, "");
     const type = document.getElementById("dsarType").value;
     const fb = document.getElementById("dsarFeedback");
-    if (!name || !address) {
-      showAuthMsg("Vui lòng nhập đầy đủ họ tên và địa chỉ giao hàng mặc định.");
-      return;
-    }
     if (!/^(0[35789])[0-9]{8}$/.test(rawPhone)) {
       fb.style.background = "#fee2e2";
       fb.style.color = "#b91c1c";
@@ -3119,10 +3107,6 @@ function bindPageSpecificFeatures() {
     const name = document.getElementById("ptName").value.trim();
     const rawPhone = document.getElementById("ptPhone").value.replace(/\s+/g, "");
     const fb = document.getElementById("ptFeedback");
-    if (!name || !address) {
-      showAuthMsg("Vui lòng nhập đầy đủ họ tên và địa chỉ giao hàng mặc định.");
-      return;
-    }
     if (!/^(0[35789])[0-9]{8}$/.test(rawPhone)) {
       fb.style.background = "#fee2e2";
       fb.style.color = "#b91c1c";

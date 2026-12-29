@@ -399,6 +399,11 @@ a {
   padding: 14px;
 }
 
+.points-redeem-card .btn {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
 .ward-finder-box {
   background: var(--bg);
   border: 1px solid var(--border);
@@ -2848,8 +2853,19 @@ a {
 .summary-row {
   display: flex;
   justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
   font-size: 14px;
   margin-bottom: 6px;
+}
+
+.summary-row > span:first-child {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.summary-row strong {
+  text-align: right;
 }
 
 .discount-val {
@@ -4063,6 +4079,40 @@ a {
   /* 4. Thẻ món & khối đánh giá thoáng, sạch chữ */
   .reviews-section {
     padding: 16px 14px;
+  }
+
+  .zone-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    padding: 10px 12px;
+  }
+
+  .zone-item > a,
+  .zone-item > strong {
+    padding-left: 20px;
+    font-size: 14px;
+  }
+
+  #reviewFilterBar {
+    flex-wrap: wrap;
+    overflow-x: visible;
+    padding-bottom: 0;
+  }
+
+  .tag-hot {
+    top: auto;
+    bottom: 6px;
+    left: 6px;
+    max-width: calc(100% - 12px);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .fav-heart {
+    top: 6px;
+    right: 6px;
   }
 
   .product-desc {
