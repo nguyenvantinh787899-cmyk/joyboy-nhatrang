@@ -935,7 +935,7 @@ function injectSharedModals() {
             </div>
             <button type="submit" class="btn btn-primary btn-block auth-submit-btn">Đăng nhập ngay</button>
             <div class="auth-divider"><span>Hoặc trải nghiệm nhanh</span></div>
-            <button type="button" class="btn btn-outline btn-block auth-demo-btn" id="demoLoginBtn"><i data-lucide="zap" class="icon-sm"></i> Dùng nhanh tài khoản Demo (0912 345 678)</button>
+            <button type="button" class="btn btn-outline btn-block auth-demo-btn" id="demoLoginBtn"><i data-lucide="zap" class="icon-sm"></i> Tài khoản Demo (0912 345 678)</button>
             <div class="auth-perks">
               <span class="inline-icon-text"><i data-lucide="check-circle-2" class="icon-sm"></i> Tự điền địa chỉ</span>
               <span class="inline-icon-text"><i data-lucide="coins" class="icon-sm"></i> Tích điểm JoyPoints</span>

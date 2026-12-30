@@ -47,8 +47,13 @@ body {
   background: var(--bg);
   color: var(--text);
   line-height: 1.5;
-  padding-bottom: 58px;
+  padding-bottom: 54px;
   overflow-x: hidden;
+}
+
+html:has(.modal-overlay:not(.hidden)),
+body:has(.modal-overlay:not(.hidden)) {
+  overflow: hidden !important;
 }
 
 a {
@@ -2924,7 +2929,11 @@ a {
   border: 2px solid var(--border);
   border-radius: 14px;
   padding: 12px;
-  display: inline-block;
+  min-width: 254px;
+  min-height: 274px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   margin-bottom: 14px;
 }
 
@@ -3970,9 +3979,9 @@ a {
   }
 }
 
-@media (min-width: 1360px) {
+@media (min-width: 1300px) {
   .nav-links {
-    gap: 18px;
+    gap: 17px;
   }
 
   .store-pill {
@@ -3987,7 +3996,7 @@ a {
 /* Keep mobile bottom nav visible on tablets until desktop nav appears */
 @media (min-width: 768px) and (max-width: 1023px) {
   body {
-    padding-bottom: 58px;
+    padding-bottom: 54px;
   }
 
   .mobile-bottom-nav {
@@ -4099,10 +4108,32 @@ a {
     align-items: center;
     justify-content: center;
     text-align: center;
-    padding: 7px 8px;
+    min-height: 44px;
+    padding: 6px 8px;
     border-radius: 10px;
     font-size: 12px;
     line-height: 1.25;
+  }
+
+  .auth-demo-btn {
+    font-size: 13px;
+    padding: 10px 12px;
+    white-space: nowrap;
+  }
+
+  .qr-body {
+    padding: 12px 16px 18px;
+  }
+
+  .qr-image-wrap {
+    min-width: 224px;
+    min-height: 244px;
+    padding: 10px;
+    margin-bottom: 10px;
+  }
+
+  .qr-image-wrap img {
+    width: 200px;
   }
 
   .reviews-section {
